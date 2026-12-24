@@ -16,7 +16,6 @@ The laptop had a swollen battery that needed to be replaced due to the potential
 
 ## Before Repair
 
-![HP Pavilion 15 with swollen battery]
 
 <img width="640" height="480" alt="IMG_5963" src="https://github.com/user-attachments/assets/d148ca0c-82dc-49ba-b375-f3144b4259a6" />
 
